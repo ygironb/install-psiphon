@@ -6,14 +6,15 @@ Es una herramienta gratuita y de código abierto diseñada para eludir bloqueos 
 ## ✨ Características Principales
 
 • Combinación de protocolos: Enruta el tráfico a través de una red global de servidores usando VPN, SSH y proxies web.
+
 • Ofuscación del tráfico: Disfraza la conexión para que parezca tráfico normal y cambie de ruta o protocolo si un método queda bloqueado.
+
 • Uso sin registro: Permite conectarse sin crear una cuenta ni ingresar correo electrónico.
 
-Alcance y limitaciones
-
 • Acceso y bloqueos: Ayuda a sortear restricciones geográficas o de red, aunque su velocidad y estabilidad dependen de la red local y del servidor elegido.
+
 • Privacidad: Cifra el tráfico hacia el servidor y oculta los sitios visitados frente al proveedor de red, pero no reemplaza buenas prácticas de seguridad ni garantiza anonimato absoluto.
-• Versiones: Cuenta con versiones gratuitas y opciones de pago o mejoras de velocidad según la plataforma (como Android, iOS y Windows).
+
 
 
 ## 🛠️ Como instalar Psiphon VPN
